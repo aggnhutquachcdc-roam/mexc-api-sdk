@@ -30,7 +30,7 @@
   "devDependencies": {
     "jsii": "1.44.1",
     "jsii-pacmak": "1.44.1",
-    "nodemon": "^2.0.15",
+    "nodemon": "^2.0.22",
     "ts-node": "^10.4.0"
   },
   "bugs": {
